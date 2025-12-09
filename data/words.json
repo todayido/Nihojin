@@ -1,0 +1,130 @@
+[
+  {
+    "id": "arigatou",
+    "term": "ありがとう",
+    "romaji": "arigatō",
+    "meaning": "谢谢 / 感谢",
+    "level": "N5",
+    "context": "日常感谢朋友、店员、陌生人",
+    "course": "shinnihon-1",
+    "expressions": [
+      { "label": "ありがとう", "register": "标准", "note": "谢谢；最常见的口语感谢", "audio": null },
+      { "label": "ありがとうございます", "register": "敬语", "note": "非常感谢；对服务人员/陌生人", "audio": null },
+      { "label": "本当にありがとうございます", "register": "敬语", "note": "由衷地感谢；加重语气", "audio": null },
+      { "label": "感謝しております", "register": "敬语", "note": "我由衷地感谢；书面或商务", "audio": null },
+      { "label": "助かりました、感謝です", "register": "敬语", "note": "多亏了你，十分感谢", "audio": null },
+      { "label": "サンキュー！", "register": "随便", "note": "谢谢啦（口语、带外来语语感）", "audio": null },
+      { "label": "どうも！", "register": "随便", "note": "多谢！常见简短回应", "audio": null },
+      { "label": "マジ感謝！", "register": "随便", "note": "真是太感谢了（夸张口语）", "audio": null },
+      { "label": "誠にありがとうございます。", "register": "更敬语", "note": "谨致谢意；公告/邮件常用", "audio": null },
+      { "label": "ありがとんかつ", "register": "搞笑", "note": "谢谢（故意谐音 tonkatsu）", "audio": null },
+      { "label": "ありガチョウ", "register": "搞笑", "note": "谢谢（谐音 gag）", "audio": null }
+    ],
+    "answers": [
+      {
+        "author": "Kana (東京)",
+        "content": "ありがとう 的重音在 **り**，结尾拖长一点更自然。对陌生人/服务人员常加「ございます」。"
+      },
+      {
+        "author": "Taichi (大阪)",
+        "content": "关西还会说「おおきに」= 谢谢，语气亲切。正式场合用「ありがとうございます」。"
+      }
+    ],
+    "examples": [
+      {
+        "jp": "手伝ってくれて、ありがとう。",
+        "zh": "谢谢你帮忙。（课本常见表达）",
+        "romaji": "Tetsudatte kurete, arigatō."
+      },
+      {
+        "jp": "今日は本当にありがとうございます。",
+        "zh": "今天真的非常感谢您。（课本敬语）",
+        "romaji": "Kyō wa hontō ni arigatō gozaimasu."
+      },
+      {
+        "jp": "君を守ってくれて、ありがとう。（映画）",
+        "zh": "谢谢你保护了我。（电影原声示例）",
+        "romaji": "Kimi o mamotte kurete, arigatō."
+      }
+    ]
+  },
+  {
+    "id": "sumimasen",
+    "term": "すみません",
+    "romaji": "sumimasen",
+    "meaning": "不好意思 / 打扰了 / 对不起 / 麻烦你",
+    "level": "N5",
+    "context": "道歉、麻烦别人、路上搭话",
+    "course": "shinnihon-1",
+    "expressions": [
+      { "label": "すみません", "register": "标准", "note": "不好意思/麻烦你/谢谢", "audio": null },
+      { "label": "すみません、お願いします", "register": "标准", "note": "不好意思，拜托了", "audio": null },
+      { "label": "ごめんなさい", "register": "随便", "note": "对不起；一般道歉", "audio": null },
+      { "label": "ほんとごめん！", "register": "随便", "note": "真的对不起（更口语）", "audio": null },
+      { "label": "すまん！", "register": "随便", "note": "抱歉（男性口语）", "audio": null },
+      { "label": "申し訳ないです", "register": "敬语", "note": "非常抱歉（郑重）", "audio": null },
+      { "label": "大変申し訳ございません", "register": "最敬语", "note": "万分抱歉（正式/严重道歉）", "audio": null },
+      { "label": "恐れ入ります", "register": "敬语", "note": "劳驾/麻烦你了（客气请求）", "audio": null },
+      { "label": "恐縮です", "register": "敬语", "note": "实在过意不去/惶恐（带感谢）", "audio": null },
+      { "label": "すまんかった…(笑)", "register": "搞笑", "note": "我错了哈（玩笑）", "audio": null }
+    ],
+    "answers": [
+      {
+        "author": "Miki (名古屋)",
+        "content": "「すみません」既能道歉也能致谢，语气柔和。请求帮助时可加「が」「が、〜お願いします」。"
+      },
+      {
+        "author": "Ryo (札幌)",
+        "content": "更正式的书面道歉会用「深くお詫び申し上げます」。口语里「恐れ入ります」「恐縮です」更客气。"
+      }
+    ],
+    "examples": [
+      {
+        "jp": "すみません、道を教えてください。",
+        "zh": "不好意思，请告诉我怎么走。（课本情景）",
+        "romaji": "Sumimasen, michi o oshiete kudasai."
+      },
+      {
+        "jp": "遅れてしまって、申し訳ありません。",
+        "zh": "迟到了，非常抱歉。（正式道歉）",
+        "romaji": "Okurete shimatte, mōshiwake arimasen."
+      },
+      {
+        "jp": "すみません、ちょっといいですか。（映画）",
+        "zh": "不好意思，可以耽误你一下吗？（电影原声示例）",
+        "romaji": "Sumimasen, chotto ii desu ka."
+      }
+    ]
+  },
+  {
+    "id": "sumimasen",
+    "term": "すみません",
+    "romaji": "sumimasen",
+    "meaning": "不好意思 / 打扰了 / 对不起 / 麻烦你",
+    "level": "N5",
+    "context": "道歉、麻烦别人、路上搭话",
+    "expressions": [
+      { "label": "ごめん！", "register": "随便", "note": "朋友之间的小道歉", "audio": null },
+      { "label": "ほんとごめん！", "register": "随便", "note": "强调歉意", "audio": null },
+      { "label": "すまん！", "register": "随便", "note": "男性口语，直率", "audio": null },
+      { "label": "すみません…", "register": "标准", "note": "呼叫别人或轻道歉", "audio": null },
+      { "label": "すみません、お願いします。", "register": "标准", "note": "搭配请求用法", "audio": null },
+      { "label": "申し訳ないです。", "register": "敬语", "note": "更郑重，适合正式道歉", "audio": null },
+      { "label": "大変申し訳ございません。", "register": "最敬语", "note": "严重或商务正式道歉", "audio": null },
+      { "label": "恐れ入ります。", "register": "敬语", "note": "麻烦别人时的客气说法", "audio": null },
+      { "label": "恐縮です。", "register": "敬语", "note": "道歉兼感谢的语感", "audio": null },
+      { "label": "すまんかった…(笑)", "register": "搞笑", "note": "带戏谑成分，关系要好", "audio": null }
+    ],
+    "answers": [
+      {
+        "author": "Miki (名古屋)",
+        "content": "すみません 也可以表示感谢，类似「麻烦你了」。面对长辈或服务人员常用。"
+      },
+      {
+        "author": "Ryo (札幌)",
+        "content": "更正式的书面道歉会用「深くお詫び申し上げます」。口语不要太过。"
+      }
+    ]
+  }
+]
+
